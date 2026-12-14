@@ -47,11 +47,11 @@ the package, and pre-install it on CI:
 <!-- x-release-please-start-version -->
 
 ```ini
-# @plugin(@seekrit/varlock-plugin@0.2.0)
+# @plugin(@seekrit/varlock-plugin@0.2.1)
 ```
 
 ```bash
-varlock install-plugin @seekrit/varlock-plugin@0.2.0
+varlock install-plugin @seekrit/varlock-plugin@0.2.1
 ```
 
 <!-- x-release-please-end -->

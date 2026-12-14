@@ -1,6 +1,6 @@
 {
   "name": "@seekrit/varlock-plugin",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "seekrit for varlock: load a seekrit environment into your .env.schema, decrypted on your machine, so the seekrit API never sees a plaintext.",
   "type": "module",
   "publishConfig": {
@@ -47,7 +47,7 @@
   "devDependencies": {
     "@seekrit/sdk": "^0.14.0",
     "@types/node": "^26.6.11",
-    "tsdown": "^0.23.8",
+    "tsdown": "^0.23.9",
     "typescript": "^6.0.3",
     "varlock": "1.26.0"
   }
