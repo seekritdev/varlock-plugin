@@ -1,0 +1,54 @@
+{
+  "name": "@seekrit/varlock-plugin",
+  "version": "0.2.0",
+  "description": "seekrit for varlock: load a seekrit environment into your .env.schema, decrypted on your machine, so the seekrit API never sees a plaintext.",
+  "type": "module",
+  "publishConfig": {
+    "access": "public"
+  },
+  "exports": {
+    "./plugin": "./dist/plugin.cjs"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "keywords": [
+    "varlock",
+    "varlock-plugin",
+    "plugin",
+    "env-spec",
+    "seekrit",
+    "secrets",
+    "secret-management",
+    "env",
+    ".env",
+    "dotenv",
+    "zero-knowledge"
+  ],
+  "homepage": "https://seekrit.dev/docs/guides/varlock",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/seekritdev/varlock-plugin.git"
+  },
+  "license": "MIT",
+  "scripts": {
+    "build": "tsdown",
+    "dev": "tsdown --watch",
+    "prepublishOnly": "node -e \"if(!/^pnpm\\//.test(process.env.npm_config_user_agent||'')){console.error('Publish with pnpm: npm publish leaves pnpm catalog and workspace specifiers in the manifest, and the package will not install.');process.exit(1)}\"",
+    "typecheck": "tsc --noEmit"
+  },
+  "peerDependencies": {
+    "varlock": ">=1.25.0"
+  },
+  "devDependencies": {
+    "@seekrit/sdk": "^0.14.0",
+    "@types/node": "^26.6.11",
+    "tsdown": "^0.23.8",
+    "typescript": "^6.0.3",
+    "varlock": "1.26.0"
+  }
+}
